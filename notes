@@ -1,10 +1,5 @@
 Tasks
-1. HTML Setup:
-Create a basic HTML structure with the following elements:
-● The question text.
-● Four buttons for answer choices.
-● An element to display feedback after an answer is selected.
-● A “Next Question” button to move onto the next question.
+
 2. JavaScript Functionality:
 ● Display Question:
 ○ Use an array of question objects, each containing:

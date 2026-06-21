@@ -37,17 +37,21 @@ for (let i = 0; i < answerButtons.length; i++) {
 
 answerButtons.forEach(button => {
   button.addEventListener("click", () => {
-    if (answerButtons[currentIndex].textContent === questionArray[currentIndex].choice[questionArray[currentIndex].answer]) {
-      result.textContent = "Correct"
-
+    if (
+      button.textContent ===
+      questionArray[currentIndex].choice[questionArray[currentIndex].answer]
+    ) {
+      result.textContent = "Correct";
     } else {
-      result.textContent = `Incorrect: Correct answer was: ${questionArray[currentIndex].choice[questionArray[currentIndex].answer]}`
+      result.textContent = `Incorrect: Correct answer was: ${questionArray[currentIndex].choice[questionArray[currentIndex].answer]
+        }`;
     }
+
     answerButtons.forEach(button => {
       button.disabled = true;
-    })
-  })
-})
+    });
+  });
+});
 
 nextQuestion.addEventListener("click", () => {
 
